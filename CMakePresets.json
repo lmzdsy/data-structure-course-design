@@ -1,0 +1,59 @@
+{
+  "version": 6,
+  "cmakeMinimumRequired": {
+    "major": 3,
+    "minor": 16,
+    "patch": 0
+  },
+  "configurePresets": [
+    {
+      "name": "vscode-mingw-debug",
+      "displayName": "VS Code MinGW Debug",
+      "description": "使用 D:/mingw64 的 g++ 和 Ninja 构建两个课程设计程序。",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/vscode-debug",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "CMAKE_CXX_COMPILER": "D:/mingw64/bin/g++.exe"
+      }
+    },
+    {
+      "name": "vscode-mingw-release",
+      "displayName": "VS Code MinGW Release",
+      "description": "使用 D:/mingw64 的 g++ 和 Ninja 生成静态链接发布版本。",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/vscode-release",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "CMAKE_CXX_COMPILER": "D:/mingw64/bin/g++.exe"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "vscode-mingw-debug",
+      "configurePreset": "vscode-mingw-debug"
+    },
+    {
+      "name": "vscode-mingw-release",
+      "configurePreset": "vscode-mingw-release"
+    }
+  ],
+  "testPresets": [
+    {
+      "name": "vscode-mingw-debug",
+      "configurePreset": "vscode-mingw-debug",
+      "output": {
+        "outputOnFailure": true
+      }
+    },
+    {
+      "name": "vscode-mingw-release",
+      "configurePreset": "vscode-mingw-release",
+      "output": {
+        "outputOnFailure": true
+      }
+    }
+  ]
+}
+

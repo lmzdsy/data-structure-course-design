@@ -1,0 +1,17 @@
+{
+  "cmake.useCMakePresets": "always",
+  "cmake.configureOnOpen": true,
+  "cmake.configurePreset": "vscode-mingw-debug",
+  "cmake.buildPreset": "vscode-mingw-debug",
+  "cmake.testPreset": "vscode-mingw-debug",
+  "cmake.defaultConfigurePreset": "vscode-mingw-debug",
+  "cmake.defaultBuildPreset": "vscode-mingw-debug",
+  "cmake.defaultTestPreset": "vscode-mingw-debug",
+  "C_Cpp.debugShortcut": false,
+  "C_Cpp.default.configurationProvider": "ms-vscode.cmake-tools",
+  "files.encoding": "utf8",
+  "files.associations": {
+    "*.h": "cpp"
+  }
+}
+
